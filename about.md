@@ -22,12 +22,12 @@ I’ve worked on engineering teams at large-scale companies, including a major c
 
 Startups and projects I’m proud of:
 
-* **[Chess Coach](https://mychesscoach.app)** – Chess lessons, puzzles and a friendly coach for beginners
-* **[Options Trading Simulator](https://learnoptions.app)** – Learn options step by step and paper trade them
-* **[Sleep Sounds](https://gocalmer.com/sleep-sounds/)** – Rain, nature sounds and calm music to fall asleep to
-* **[Smash](https://smashpadel.org)** – Padel tracker for Apple Watch
-* **[Calmer](https://gocalmer.com/)** – Anxiety and panic attack relief app
-* **[StockMarketGame.net](https://stockmarketgame.net)** – Mobile trading simulator and interactive school to learn about stock market
+* [Chess Coach](https://mychesscoach.app) – Chess lessons, puzzles and a friendly coach for beginners
+* [Options Trading Simulator](https://learnoptions.app) – Learn options step by step and paper trade them
+* [Sleep Sounds](https://gocalmer.com/sleep-sounds/) – Rain, nature sounds and calm music to fall asleep to
+* [Smash](https://smashpadel.org) – Padel tracker for Apple Watch
+* [Calmer](https://gocalmer.com/) – Anxiety and panic attack relief app
+* [StockMarketGame.net](https://stockmarketgame.net) – Mobile trading simulator and interactive school to learn about stock market
 * [BitcoinHero](https://bitcoinhero.me) – Free Bitcoin trading simulator
 * [Datazenit](http://datazenit.com) – MySQL and PostgreSQL GUI database tool
 * [Sensei Grid](https://datazenit.com/static/sensei-grid/examples/index.html) – Lightweight data grid library used in Datazenit
