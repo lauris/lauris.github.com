@@ -18,7 +18,7 @@ I love working with Scala, JavaScript/TypeScript, Go, and Rust, usually alongsid
 
 In earlier years, I did quite a bit of client work with PHP and MySQL (the good old dog days).
 
-I’ve worked on engineering teams at large-scale companies, including a major crypto exchange, and have also built a few startups.
+I’ve worked on engineering teams at large-scale companies in finance, and have also built a few startups.
 
 Startups and projects I’m proud of:
 
